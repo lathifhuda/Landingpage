@@ -1,0 +1,52 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./index.html", "./main.js"],
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00433C', 'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D5C53', 'light-on-primary-container': '#8ED2C6',
+        'light-secondary': '#A73918', 'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE7952', 'light-on-secondary-container': '#6C1900',
+        'light-tertiary': '#5F2C1A',
+        'light-surface': '#F8FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F2',
+        'light-surface-container': '#ECEEEC',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DAE5E1',
+        'light-on-surface-variant': '#3F4947',
+        'light-outline-variant': '#BEC9C6',
+      },
+      borderRadius: { sm: '6px', DEFAULT: '12px', md: '16px', lg: '24px', xl: '32px', full: '9999px' },
+      spacing: {
+        'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px',
+        'gutter-xl': '32px', 'section-sm': '48px', 'section-lg': '80px', 'page-margin': '24px',
+      },
+      fontFamily: {
+        headline: ['"Wix Madefor Display"', 'sans-serif'],
+        title: ['"Instrument Sans"', 'sans-serif'],
+        body: ['"Instrument Sans"', 'sans-serif'],
+        label: ['"Instrument Sans"', 'sans-serif'],
+        mono: ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: { 'state-change': '120ms', 'surface-enter': '280ms' },
+      transitionTimingFunction: { 'state-change': 'ease-out', 'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)' },
+    },
+  },
+};

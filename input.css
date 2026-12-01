@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+.material-symbols-outlined {
+  display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+  box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+}
+
+@layer components {
+  .focus-ring { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary; }
+  .btn { @apply inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shrink-0 hover:bg-light-primary-container transition-colors duration-state-change focus-ring; }
+  .chip { @apply inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full font-label text-label-md border transition-colors duration-state-change focus-ring; }
+  .chip-off { @apply bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:border-light-primary; }
+  .chip-on { @apply bg-light-primary text-light-on-primary border-light-primary; }
+  .badge { @apply inline-flex items-center px-3 py-1 rounded-full font-label text-label-md shadow-sm bg-light-surface-container-lowest text-light-on-surface; }
+  .badge-hot { @apply bg-light-secondary-container text-light-on-secondary-container; }
+  .card { @apply h-full bg-light-surface-container-lowest rounded-lg overflow-hidden border border-light-outline-variant/60 shadow-sm flex flex-col justify-between transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1; }
+  .card-foot { @apply px-gutter-md py-gutter-md bg-light-surface-container-low flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant/40; }
+  .price { @apply font-title text-title-md text-light-primary tabular-nums; }
+  .meta { @apply font-body text-body-sm text-light-on-surface-variant; }
+  .fitur { @apply py-gutter-md flex items-start gap-gutter-md; }
+  .fitur-icon { @apply w-10 h-10 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0; }
+  .foot-link { @apply font-body text-body-sm text-light-on-surface-variant hover:text-light-primary; }
+  .nav-link { @apply font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change; }
+}
